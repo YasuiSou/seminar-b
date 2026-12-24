@@ -1,0 +1,31 @@
+pair_id,image,A,B,comparison
+q025,skier,layout 物3 s0.8,shuffle 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q004,461275,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q010,399764,none,layout 物3 s0.8,layout 物3 s0.8 vs none
+q001,574315,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q022,574315,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q006,477955,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q021,383621,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q009,stop_sign,none,layout 物3 s0.8,layout 物3 s0.8 vs none
+q018,244411,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q000,293474,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q007,95786,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q005,cats,none,layout 物3 s0.8,layout 物3 s0.8 vs none
+q026,36660,layout 物3 s0.8,shuffle 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q015,477955,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q019,399764,layout 物3 s0.8,shuffle 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q028,484351,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q008,69356,none,layout 物3 s0.8,layout 物3 s0.8 vs none
+q024,bear,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q013,506310,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q020,288882,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q017,stop_sign,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q012,91495,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q023,living_room,layout 物3 s0.8,shuffle 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q016,506310,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q003,tennis_kids,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q027,267940,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q002,288882,layout 物3 s0.8,none,layout 物3 s0.8 vs none
+q014,135561,none,layout 物3 s0.8,layout 物3 s0.8 vs none
+q029,341469,shuffle 物3 s0.8,layout 物3 s0.8,layout 物3 s0.8 vs shuffle 物3 s0.8
+q011,36660,none,layout 物3 s0.8,layout 物3 s0.8 vs none
